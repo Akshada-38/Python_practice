@@ -1,10 +1,12 @@
-class Company:
-  def __init__(self, employees):
-    self.employees = employees
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
 
-  def __len__(self):
-    return len(self.employees)
+  def __lt__(self, other):
+    return self.age < other.age
 
-c1 = Company(["Emil", "Tobias", "Linus"])
+p1 = Person("Emil", 22)
+p2 = Person("Tobias", 19)
 
-print(len(c1))
+print(p1 < p2)
